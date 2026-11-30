@@ -1,5 +1,3 @@
-
-
 # Create a student dictionary
 student = {
     "name": "Rahul",
